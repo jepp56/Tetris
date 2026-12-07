@@ -1,3 +1,5 @@
+package org.cis1200;
+
 import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.Font;
@@ -20,21 +22,22 @@ public class Game extends JPanel implements KeyListener {
     private static final String BEST_FILE = "tetris_highscore.txt";
 
     private static final String INSTRUCTIONS =
-        "ABOUT THE GAME\n   Pieces fall from the top. Fill a complete row to clear it.\n"
-        + "   The game ends when the stack reaches the top. "
+        "ABOUT THE GAME\n"
+                + "   Pieces fall from the top. Fill a complete row to clear it.\n"
+                + "   The game ends when the stack reaches the top. "
         + "\n\n"
         + "HOW TO PLAY\n"
-        + "   Left & Right arrows:  move the piece horizontally\n"
-        + "   Up arrow:  rotates the piece clockwise 90 degrees\n"
-        + "   Down arrow:  drop one row\n"
-        + "   Space:  instantly drops piece to the bottom\n"
-        + "   P:  pause        R:  restart\n"
-        + "   S:  save game    L:  load game\n"
+                + "   Left & Right arrows:  move the piece horizontally\n"
+                + "   Up arrow:  rotates the piece clockwise 90 degrees\n"
+                + "   Down arrow:  drop one row\n"
+                + "   Space:  instantly drops piece to the bottom\n"
+                + "   P:  pause        R:  restart\n"
+                + "   S:  save game    L:  load game\n"
         + "\n"
         + "FEATURES\n"
-        + "   - White single blocks is a bomb piece that clears the 3x3 area around them.\n"
-        + "   - Pink single blocks is a special piece that clears the entire column.\n"
-        + "   - Every 10 lines the level goes up and the pieces fall faster.\n";
+                + "   - White single blocks is a bomb piece that clears the 3x3 area around them.\n"
+                + "   - Pink single blocks is a special piece that clears the entire column.\n"
+                + "   - Every 10 lines the level goes up and the pieces fall faster.\n";
 
     private static final Color[] COLORS = {
         // empty pieces are blck    
@@ -260,7 +263,7 @@ public class Game extends JPanel implements KeyListener {
     private void saveGame() {
         try {
             state.save(SAVE_FILE);
-            JOptionPane.showMessageDialog(this, "Game saved!");
+            JOptionPane.showMessageDialog(this, "org.cis1200.Game saved!");
         } catch (IOException ex) {
             JOptionPane.showMessageDialog(this, "Could not save: " + ex.getMessage());
         }

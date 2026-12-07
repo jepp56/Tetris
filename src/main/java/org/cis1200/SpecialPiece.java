@@ -1,3 +1,5 @@
+package org.cis1200;
+
 public class SpecialPiece extends Piece {
     public SpecialPiece() {
         super(8);

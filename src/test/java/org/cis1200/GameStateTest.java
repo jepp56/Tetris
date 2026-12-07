@@ -1,6 +1,11 @@
+package org.cis1200;
+
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
+
+import org.cis1200.GameState;
+import org.cis1200.Piece;
 import org.junit.Test;
 
 public class GameStateTest {

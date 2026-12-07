@@ -1,3 +1,5 @@
+package org.cis1200;
+
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.FileWriter;
@@ -189,7 +191,7 @@ public class GameState {
             g.lines = Integer.parseInt(in.readLine().trim());
 
             if (!g.board.isValid(cur)) {
-                throw new IOException("Piece overlaps the board.");
+                throw new IOException("org.cis1200.Piece overlaps the board.");
             }
             g.current = cur;
             g.next = Piece.create(nextType);

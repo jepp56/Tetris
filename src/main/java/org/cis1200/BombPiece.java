@@ -1,3 +1,5 @@
+package org.cis1200;
+
 /**
  * A single block that blows up the 3x3 area around it when it lands.
  */

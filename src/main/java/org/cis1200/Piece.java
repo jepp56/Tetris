@@ -1,3 +1,4 @@
+package org.cis1200;
 
 public class Piece {
 
